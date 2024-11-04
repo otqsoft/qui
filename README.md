@@ -52,19 +52,19 @@
 
 **自定义组件列表**
 
-![](images\l1.png)
+<img src="images/l1.png" >
 
 **q-table-v2**
 
 可根据数据字典生成表格内容、搜索选项、设置和导出功能
 
-![](images\l2.png)
+<img src="images/l2.png" >
 
-![](images\l3.png)
+<img src="images/l3.png" >
 
-![](images\l4.png)
+<img src="images/l4.png" >
 
-![](images\l5.png)
+<img src="images/l5.png" >
 
 
 
