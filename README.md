@@ -1,5 +1,5 @@
 <div align="center">
-	![logo](images/logo.png)
+	<img src="images/logo.png" >
     <p>
         <h1>Q-UI V2.0</h1>
     </p>
