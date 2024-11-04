@@ -1,5 +1,5 @@
 <div align="center">
-	<img src="http://124.223.182.186:8080/web/doc/doc/vue/images/logo.png" >
+	![logo](images/logo.png)
     <p>
         <h1>Q-UI V2.0</h1>
     </p>
