@@ -1,0 +1,16 @@
+export const BackImageList = [
+	{name: '预置背景1', path: '/images/datav/back/1.png'},
+	{name: '预置背景2', path: '/images/datav/back/2.png'},
+	{name: '预置背景3', path: '/images/datav/back/3.jpg'},
+	{name: '预置背景4', path: '/images/datav/back/4.jpg'},
+	{name: '预置背景5', path: '/images/datav/back/5.jpg'},
+	{name: '预置背景6', path: '/images/datav/back/6.png'},
+	{name: '预置背景7', path: '/images/datav/back/7.jpg'},
+	{name: '预置背景8', path: '/images/datav/back/8.png'},
+	{name: '预置背景9', path: '/images/datav/back/9.png'},
+	{name: '预置背景10', path: '/images/datav/back/10.png'},
+	{name: '预置背景11', path: '/images/datav/back/11.png'},
+	{name: '预置背景12', path: '/images/datav/back/12.png'},
+	{name: '预置背景13', path: '/images/datav/back/13.png'},
+	{name: '预置背景14', path: '/images/datav/back/14.jpg'},
+]

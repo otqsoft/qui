@@ -1,0 +1,17 @@
+export const DemoNoticeList = [
+	{'kind': 'broadcast', 'id':'001', 'title':'系统广播测试', 'tag1':'重要', 'tag2':'信息', 'state':'Y', 'content':'测试数据', 'time':'2023-09-01 15:30:00'},
+	{'kind': 'broadcast', 'id':'2', 'title':'系统广播测试', 'tag1':'重要', 'state':'Y', 'content':'测试数据', 'time':'2023-09-01 15:30:00'},
+	{'kind': 'broadcast', 'id':'003', 'title':'系统广播测试', 'content':'测试数据', 'time':'2023-09-01 15:30:00'},
+	{'kind': 'broadcast', 'id':'004', 'title':'系统广播测试', 'tag1':'重要', 'state':'Y', 'content':'测试数据', 'time':'2023-09-01 15:30:00'},
+	{'kind': 'broadcast', 'id':'005', 'title':'系统广播测试', 'tag1':'重要', 'state':'Y', 'content':'测试数据', 'time':'2023-09-01 15:30:00'},
+	{'kind': 'broadcast', 'id':'006', 'title':'系统广播测试', 'content':'测试数据', 'time':'2023-09-01 15:30:00'},
+	{'kind': 'broadcast', 'id':'007', 'title':'系统广播测试', 'state':'Y', 'content':'测试数据', 'time':'2023-09-01 15:30:00'},
+	{'kind': 'broadcast', 'id':'008', 'title':'系统广播测试', 'state':'Y', 'content':'测试数据', 'time':'2023-09-01 15:30:00'},
+	{'kind': 'broadcast', 'id':'009', 'title':'系统广播测试', 'state':'Y', 'content':'测试数据', 'time':'2023-09-01 15:30:00'},
+	{'kind': 'mail', 'id':'010', 'title':'站内信测试', 'tag1':'重要', 'tag2':'信息', 'content':'测试数据', 'time':'2023-09-01 15:30:00'},
+	{'kind': 'mail', 'id':'011', 'title':'站内信测试', 'tag2':'信息', 'content':'测试数据', 'time':'2023-09-01 15:30:00'},
+	{'kind': 'mail', 'id':'012', 'title':'站内信测试', 'state':'Y', 'content':'测试数据', 'time':'2023-09-01 15:30:00'},
+	{'kind': 'mail', 'id':'013', 'title':'站内信测试', 'state':'Y', 'content':'测试数据', 'time':'2023-09-01 15:30:00'},
+	{'kind': 'mail', 'id':'014', 'title':'站内信测试', 'content':'测试数据', 'time':'2023-09-01 15:30:00'},
+	{'kind': 'mail', 'id':'015', 'title':'站内信测试', 'content':'测试数据', 'time':'2023-09-01 15:30:00'},
+]
